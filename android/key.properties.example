@@ -1,0 +1,5 @@
+# Renomeie este arquivo para key.properties e preencha com os dados do seu keystore
+storePassword=SUA_SENHA_DO_KEYSTORE
+keyPassword=SUA_SENHA_DA_CHAVE
+keyAlias=upload
+storeFile=caminho/para/seu/upload-keystore.jks
